@@ -1,0 +1,8 @@
+# 数组运算和颜色/位置特征计算
+numpy>=1.26,<3
+# 图像读取、缩放及标注
+Pillow>=10
+# 图像识别、连通域及实时预览（需要带 GUI 的版本）
+opencv-python>=4.8,<5
+# Windows Graphics Capture；固定使用支持显式 HWND 捕获的版本
+windows-capture==2.0.1; sys_platform == "win32"
